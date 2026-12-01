@@ -1,0 +1,7 @@
+{
+  "name": "xlights_custom",
+  "build": { "libArchive": false },
+  "dependencies": {
+    "DHT_nonblocking": "https://github.com/alwynallan/DHT_nonblocking"
+  }
+}
